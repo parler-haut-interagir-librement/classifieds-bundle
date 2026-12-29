@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a0565fb95b6155dbfdcd3f16738b55f5624b34b25077bc55fc14d8b1e2e18637 -->
+<!-- phil-dev source-sha256=4bf0b2d2358959a26fbc2fd13c3a467a58c22b3fac35e665260016757ce30d92 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/classifieds-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-29
+
+### Sécurité
+
+- Refuse `phil/calendar-bundle` avant la 0.5.0-alpha quand il est installé, où MySQL laissait un membre lire et effacer
+  le calendrier d'un autre ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.0-alpha - 2026-12-26
 
