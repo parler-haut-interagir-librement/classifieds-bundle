@@ -6,6 +6,14 @@ All notable changes to `phil/classifieds-bundle` will be documented in this file
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2027-01-01
+
+### Changed
+
+- The development requirements accept `phil/calendar-bundle` 0.6, the minor version its main branch opens, as well as
+  0.5.
+- Accepts `phil/media-bundle` 0.9, the minor version its main branch opens, as well as 0.8.
+
 ## 0.1.1-alpha - 2026-12-29
 
 ### Security

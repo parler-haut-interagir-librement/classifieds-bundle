@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=4bf0b2d2358959a26fbc2fd13c3a467a58c22b3fac35e665260016757ce30d92 -->
+<!-- phil-dev source-sha256=d958a585bd7e5b48cc1ca9b8c9f939d1cc86bc5a06f311515772aa567141013d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/classifieds-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2027-01-01
+
+### Modifié
+
+- Les exigences de développement acceptent `phil/calendar-bundle` 0.6, la version mineure qu'ouvre sa branche
+  principale, en plus de 0.5.
+- Accepte `phil/media-bundle` 0.9, la version mineure qu'ouvre sa branche principale, ainsi que 0.8.
 
 ## 0.1.1-alpha - 2026-12-29
 
